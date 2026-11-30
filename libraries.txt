@@ -1,0 +1,2 @@
+# No external libraries required.
+# The sketch uses Arduino core functions only.
